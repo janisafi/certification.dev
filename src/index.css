@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+  @apply bg-fixed bg-center bg-no-repeat bg-cover;
+  background-image: url('/path-to-your-cool-background.jpg'); 
+}
